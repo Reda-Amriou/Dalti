@@ -5,6 +5,3 @@ template-arb-file: app_fr.arb
 output-localization-file: app_localizations.dart
 output-class: AppLocalizations
 nullable-getter: false
-# Needed on Flutter < 3.32 so the file is generated in lib/l10n
-# (newer versions ignore it with a warning).
-synthetic-package: false
