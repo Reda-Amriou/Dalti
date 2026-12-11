@@ -1,0 +1,10 @@
+# Flutter localization (gen-l10n): generates lib/l10n/app_localizations.dart
+# from the ARB files. French is the template language.
+arb-dir: lib/l10n
+template-arb-file: app_fr.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false
+# Needed on Flutter < 3.32 so the file is generated in lib/l10n
+# (newer versions ignore it with a warning).
+synthetic-package: false

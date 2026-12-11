@@ -1,0 +1,70 @@
+# Builds the Dalti release APK on GitHub's servers.
+# Runs on every push to main, and can be started by hand (Actions tab → Build APK → Run workflow).
+# The APK is attached to the run (Artifacts) and to a "latest" GitHub release.
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Generate the Android project (lib/ and test/ are kept)
+        run: flutter create . --project-name dalti --org dz.dalti --platforms=android
+
+      - name: Set minSdk 23 and the INTERNET permission
+        run: |
+          GRADLE=android/app/build.gradle.kts
+          sed -i 's/minSdk = flutter.minSdkVersion/minSdk = 23/' "$GRADLE"
+          grep -n "minSdk" "$GRADLE"
+          MANIFEST=android/app/src/main/AndroidManifest.xml
+          grep -q 'android.permission.INTERNET' "$MANIFEST" || \
+            sed -i 's#<application#<uses-permission android:name="android.permission.INTERNET"/>\n    <application#' "$MANIFEST"
+          head -5 "$MANIFEST"
+
+      - name: Get packages and generate translations
+        run: |
+          flutter pub get
+          flutter gen-l10n
+
+      - name: Analyze
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+
+      - name: Build release APK
+        run: flutter build apk --release
+
+      - name: Rename APK
+        run: cp build/app/outputs/flutter-apk/app-release.apk dalti.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dalti-apk
+          path: dalti.apk
+
+      - name: Publish as the "latest" release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Dalti APK (latest build)
+          body: Built from commit ${{ github.sha }}.
+          files: dalti.apk
+          make_latest: true

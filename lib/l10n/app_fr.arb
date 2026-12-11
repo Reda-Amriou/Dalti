@@ -1,0 +1,1270 @@
+{
+  "@@locale": "fr",
+  "appName": "Dalti",
+  "@appName": {
+    "description": "Dalti: app_name"
+  },
+  "tagline": "Votre tour, sans faire la chaîne.",
+  "@tagline": {
+    "description": "Dalti: tagline"
+  },
+  "next": "Suivant",
+  "@next": {
+    "description": "Dalti: next"
+  },
+  "skipOnb": "Passer",
+  "@skipOnb": {
+    "description": "Dalti: skip_onb"
+  },
+  "start": "Commencer",
+  "@start": {
+    "description": "Dalti: start"
+  },
+  "yes": "Oui",
+  "@yes": {
+    "description": "Dalti: yes"
+  },
+  "no": "Non",
+  "@no": {
+    "description": "Dalti: no"
+  },
+  "cancel": "Annuler",
+  "@cancel": {
+    "description": "Dalti: cancel"
+  },
+  "confirm": "Confirmer",
+  "@confirm": {
+    "description": "Dalti: confirm"
+  },
+  "add": "Ajouter",
+  "@add": {
+    "description": "Dalti: add"
+  },
+  "send": "Envoyer",
+  "@send": {
+    "description": "Dalti: send"
+  },
+  "min": "min",
+  "@min": {
+    "description": "Dalti: min"
+  },
+  "language": "Langue",
+  "@language": {
+    "description": "Dalti: language"
+  },
+  "onb1Title": "Fini la chaîne",
+  "@onb1Title": {
+    "description": "Dalti: onb1_title"
+  },
+  "onb1Body": "Réservez votre ticket à distance : poste, clinique, coiffeur ou restaurant.",
+  "@onb1Body": {
+    "description": "Dalti: onb1_body"
+  },
+  "onb2Title": "Suivez la file en direct",
+  "@onb2Title": {
+    "description": "Dalti: onb2_title"
+  },
+  "onb2Body": "Numéro en cours, personnes devant vous et temps d'attente estimé.",
+  "@onb2Body": {
+    "description": "Dalti: onb2_body"
+  },
+  "onb3Title": "On vous prévient : c'est Dalti !",
+  "@onb3Title": {
+    "description": "Dalti: onb3_title"
+  },
+  "onb3Body": "Recevez une alerte quand votre tour approche, puis montrez votre QR code à l'accueil.",
+  "@onb3Body": {
+    "description": "Dalti: onb3_body"
+  },
+  "loginTitle": "Connexion",
+  "@loginTitle": {
+    "description": "Dalti: login_title"
+  },
+  "loginSub": "Entrez votre numéro mobile algérien. Pas besoin d'email.",
+  "@loginSub": {
+    "description": "Dalti: login_sub"
+  },
+  "fullName": "Nom et prénom",
+  "@fullName": {
+    "description": "Dalti: full_name"
+  },
+  "phone": "Numéro de téléphone",
+  "@phone": {
+    "description": "Dalti: phone"
+  },
+  "invalidPhone": "Numéro invalide (ex : 0555 12 34 56)",
+  "@invalidPhone": {
+    "description": "Dalti: invalid_phone"
+  },
+  "invalidName": "Entrez votre nom",
+  "@invalidName": {
+    "description": "Dalti: invalid_name"
+  },
+  "sendCode": "Recevoir le code par SMS",
+  "@sendCode": {
+    "description": "Dalti: send_code"
+  },
+  "otpTitle": "Vérification",
+  "@otpTitle": {
+    "description": "Dalti: otp_title"
+  },
+  "otpSub": "Saisissez le code à 6 chiffres envoyé par SMS au",
+  "@otpSub": {
+    "description": "Dalti: otp_sub"
+  },
+  "demoCode": "MVP : code de démonstration 123456",
+  "@demoCode": {
+    "description": "Dalti: demo_code"
+  },
+  "verify": "Vérifier",
+  "@verify": {
+    "description": "Dalti: verify"
+  },
+  "wrongCode": "Code incorrect",
+  "@wrongCode": {
+    "description": "Dalti: wrong_code"
+  },
+  "roleTitle": "Vous êtes…",
+  "@roleTitle": {
+    "description": "Dalti: role_title"
+  },
+  "roleClient": "Client / Citoyen",
+  "@roleClient": {
+    "description": "Dalti: role_client"
+  },
+  "roleClientDesc": "Je réserve des tickets et je suis la file à distance.",
+  "@roleClientDesc": {
+    "description": "Dalti: role_client_desc"
+  },
+  "roleProvider": "Gérant d'établissement",
+  "@roleProvider": {
+    "description": "Dalti: role_provider"
+  },
+  "roleProviderDesc": "Je gère la file de ma clinique, mon bureau de poste, mon salon…",
+  "@roleProviderDesc": {
+    "description": "Dalti: role_provider_desc"
+  },
+  "chooseEstablishment": "Choisissez votre établissement",
+  "@chooseEstablishment": {
+    "description": "Dalti: choose_establishment"
+  },
+  "navHome": "Accueil",
+  "@navHome": {
+    "description": "Dalti: nav_home"
+  },
+  "navTickets": "Mon ticket",
+  "@navTickets": {
+    "description": "Dalti: nav_tickets"
+  },
+  "navHistory": "Historique",
+  "@navHistory": {
+    "description": "Dalti: nav_history"
+  },
+  "navProfile": "Profil",
+  "@navProfile": {
+    "description": "Dalti: nav_profile"
+  },
+  "hello": "Salam",
+  "@hello": {
+    "description": "Dalti: hello"
+  },
+  "homeQuestion": "Où allez-vous aujourd'hui ?",
+  "@homeQuestion": {
+    "description": "Dalti: home_question"
+  },
+  "searchHint": "Rechercher un établissement, une commune…",
+  "@searchHint": {
+    "description": "Dalti: search_hint"
+  },
+  "allWilayas": "Toutes les wilayas",
+  "@allWilayas": {
+    "description": "Dalti: all_wilayas"
+  },
+  "wilaya": "Wilaya",
+  "@wilaya": {
+    "description": "Dalti: wilaya"
+  },
+  "catAll": "Tout",
+  "@catAll": {
+    "description": "Dalti: cat_all"
+  },
+  "catClinic": "Cliniques",
+  "@catClinic": {
+    "description": "Dalti: cat_clinic"
+  },
+  "catPost": "Poste",
+  "@catPost": {
+    "description": "Dalti: cat_post"
+  },
+  "catBarber": "Coiffeurs",
+  "@catBarber": {
+    "description": "Dalti: cat_barber"
+  },
+  "catRestaurant": "Restaurants",
+  "@catRestaurant": {
+    "description": "Dalti: cat_restaurant"
+  },
+  "rushTitle": "Jour d'affluence à la poste",
+  "@rushTitle": {
+    "description": "Dalti: rush_title"
+  },
+  "rushBody": "Du 18 au 22 du mois et le samedi, les bureaux sont saturés. Prenez votre ticket à distance.",
+  "@rushBody": {
+    "description": "Dalti: rush_body"
+  },
+  "activeTicket": "Ticket en cours",
+  "@activeTicket": {
+    "description": "Dalti: active_ticket"
+  },
+  "nearby": "Établissements",
+  "@nearby": {
+    "description": "Dalti: nearby"
+  },
+  "results": "résultats",
+  "@results": {
+    "description": "Dalti: results"
+  },
+  "peopleAhead": "personnes devant vous",
+  "@peopleAhead": {
+    "description": "Dalti: people_ahead"
+  },
+  "ahead": "devant",
+  "@ahead": {
+    "description": "Dalti: ahead"
+  },
+  "waiting": "en attente",
+  "@waiting": {
+    "description": "Dalti: waiting"
+  },
+  "estWait": "Attente estimée",
+  "@estWait": {
+    "description": "Dalti: est_wait"
+  },
+  "nowServing": "Numéro en cours",
+  "@nowServing": {
+    "description": "Dalti: now_serving"
+  },
+  "open": "Ouvert",
+  "@open": {
+    "description": "Dalti: open"
+  },
+  "paused": "En pause",
+  "@paused": {
+    "description": "Dalti: paused"
+  },
+  "closed": "Fermé",
+  "@closed": {
+    "description": "Dalti: closed"
+  },
+  "noResults": "Aucun établissement trouvé",
+  "@noResults": {
+    "description": "Dalti: no_results"
+  },
+  "km": "km",
+  "@km": {
+    "description": "Dalti: km"
+  },
+  "reviews": "Avis",
+  "@reviews": {
+    "description": "Dalti: reviews"
+  },
+  "hours": "Horaires",
+  "@hours": {
+    "description": "Dalti: hours"
+  },
+  "hoursValue": "Dim – Jeu · 08:00 – 16:30 (week-end ven. & sam. matin)",
+  "@hoursValue": {
+    "description": "Dalti: hours_value"
+  },
+  "services": "Services / guichets",
+  "@services": {
+    "description": "Dalti: services"
+  },
+  "bestTime": "Meilleur moment pour venir",
+  "@bestTime": {
+    "description": "Dalti: best_time"
+  },
+  "quiet": "calme",
+  "@quiet": {
+    "description": "Dalti: quiet"
+  },
+  "busy": "chargé",
+  "@busy": {
+    "description": "Dalti: busy"
+  },
+  "takeTicket": "Prendre un ticket",
+  "@takeTicket": {
+    "description": "Dalti: take_ticket"
+  },
+  "noReviews": "Pas encore d'avis",
+  "@noReviews": {
+    "description": "Dalti: no_reviews"
+  },
+  "bookTitle": "Réserver",
+  "@bookTitle": {
+    "description": "Dalti: book_title"
+  },
+  "chooseService": "Choisissez le service",
+  "@chooseService": {
+    "description": "Dalti: choose_service"
+  },
+  "modeNow": "Ticket maintenant",
+  "@modeNow": {
+    "description": "Dalti: mode_now"
+  },
+  "modeAppointment": "Rendez-vous",
+  "@modeAppointment": {
+    "description": "Dalti: mode_appointment"
+  },
+  "priority": "Accès prioritaire",
+  "@priority": {
+    "description": "Dalti: priority"
+  },
+  "priorityDesc": "Personnes âgées, femmes enceintes, personnes handicapées. Justificatif à l'accueil.",
+  "@priorityDesc": {
+    "description": "Dalti: priority_desc"
+  },
+  "chooseDay": "Choisissez un jour",
+  "@chooseDay": {
+    "description": "Dalti: choose_day"
+  },
+  "chooseSlot": "Choisissez un créneau",
+  "@chooseSlot": {
+    "description": "Dalti: choose_slot"
+  },
+  "errClosed": "Cette file est fermée pour le moment.",
+  "@errClosed": {
+    "description": "Dalti: err_closed"
+  },
+  "errPaused": "File en pause, réessayez dans un instant.",
+  "@errPaused": {
+    "description": "Dalti: err_paused"
+  },
+  "errDuplicate": "Vous avez déjà un ticket actif dans cet établissement.",
+  "@errDuplicate": {
+    "description": "Dalti: err_duplicate"
+  },
+  "errSlot": "Choisissez un créneau",
+  "@errSlot": {
+    "description": "Dalti: err_slot"
+  },
+  "ticketBooked": "Ticket réservé !",
+  "@ticketBooked": {
+    "description": "Dalti: ticket_booked"
+  },
+  "appointmentBooked": "Rendez-vous confirmé !",
+  "@appointmentBooked": {
+    "description": "Dalti: appointment_booked"
+  },
+  "ticketTitle": "Mon ticket",
+  "@ticketTitle": {
+    "description": "Dalti: ticket_title"
+  },
+  "yourNumber": "Votre numéro",
+  "@yourNumber": {
+    "description": "Dalti: your_number"
+  },
+  "statusWaiting": "Vous êtes dans la file",
+  "@statusWaiting": {
+    "description": "Dalti: status_waiting"
+  },
+  "statusSoon": "Votre tour approche, mettez-vous en route !",
+  "@statusSoon": {
+    "description": "Dalti: status_soon"
+  },
+  "statusCalled": "C'est Dalti ! Présentez-vous au guichet.",
+  "@statusCalled": {
+    "description": "Dalti: status_called"
+  },
+  "statusServed": "Servi, merci !",
+  "@statusServed": {
+    "description": "Dalti: status_served"
+  },
+  "statusSkipped": "Tour manqué",
+  "@statusSkipped": {
+    "description": "Dalti: status_skipped"
+  },
+  "statusCancelled": "Annulé",
+  "@statusCancelled": {
+    "description": "Dalti: status_cancelled"
+  },
+  "statusScheduled": "Rendez-vous confirmé",
+  "@statusScheduled": {
+    "description": "Dalti: status_scheduled"
+  },
+  "showQr": "Montrez ce QR code à l'accueil pour confirmer votre arrivée",
+  "@showQr": {
+    "description": "Dalti: show_qr"
+  },
+  "checkedIn": "Arrivée confirmée",
+  "@checkedIn": {
+    "description": "Dalti: checked_in"
+  },
+  "cancelTicket": "Annuler le ticket",
+  "@cancelTicket": {
+    "description": "Dalti: cancel_ticket"
+  },
+  "cancelConfirm": "Voulez-vous vraiment annuler ce ticket ? Votre place sera libérée.",
+  "@cancelConfirm": {
+    "description": "Dalti: cancel_confirm"
+  },
+  "missedRule": "Si vous êtes absent à l'appel, le guichet peut sauter votre ticket.",
+  "@missedRule": {
+    "description": "Dalti: missed_rule"
+  },
+  "alertSoonTitle": "Dalti approche !",
+  "@alertSoonTitle": {
+    "description": "Dalti: alert_soon_title"
+  },
+  "alertSoonBody": "{n} personne(s) devant vous à {place}.",
+  "@alertSoonBody": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "place": {
+        "type": "String"
+      }
+    },
+    "description": "Dalti: alert_soon_body"
+  },
+  "alertCalledTitle": "C'est Dalti !",
+  "@alertCalledTitle": {
+    "description": "Dalti: alert_called_title"
+  },
+  "alertCalledBody": "Ticket {code} : présentez-vous au guichet.",
+  "@alertCalledBody": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    },
+    "description": "Dalti: alert_called_body"
+  },
+  "alertSkippedBody": "Ticket {code} sauté : vous étiez absent.",
+  "@alertSkippedBody": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    },
+    "description": "Dalti: alert_skipped_body"
+  },
+  "alertServedBody": "Merci ! Notez votre visite à {place}.",
+  "@alertServedBody": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    },
+    "description": "Dalti: alert_served_body"
+  },
+  "smsSent": "SMS de secours envoyé",
+  "@smsSent": {
+    "description": "Dalti: sms_sent"
+  },
+  "noActive": "Aucun ticket actif",
+  "@noActive": {
+    "description": "Dalti: no_active"
+  },
+  "noActiveSub": "Trouvez un établissement et prenez votre ticket en quelques secondes.",
+  "@noActiveSub": {
+    "description": "Dalti: no_active_sub"
+  },
+  "explore": "Explorer",
+  "@explore": {
+    "description": "Dalti: explore"
+  },
+  "appointments": "Rendez-vous à venir",
+  "@appointments": {
+    "description": "Dalti: appointments"
+  },
+  "inLineNow": "Dans la file maintenant",
+  "@inLineNow": {
+    "description": "Dalti: in_line_now"
+  },
+  "historyEmpty": "Pas encore d'historique",
+  "@historyEmpty": {
+    "description": "Dalti: history_empty"
+  },
+  "rate": "Noter",
+  "@rate": {
+    "description": "Dalti: rate"
+  },
+  "rateTitle": "Comment s'est passée votre visite ?",
+  "@rateTitle": {
+    "description": "Dalti: rate_title"
+  },
+  "commentHint": "Un commentaire (optionnel)",
+  "@commentHint": {
+    "description": "Dalti: comment_hint"
+  },
+  "thanksReview": "Merci pour votre avis !",
+  "@thanksReview": {
+    "description": "Dalti: thanks_review"
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Dalti: notifications"
+  },
+  "noNotifications": "Aucune notification",
+  "@noNotifications": {
+    "description": "Dalti: no_notifications"
+  },
+  "alertThreshold": "M'alerter quand il reste",
+  "@alertThreshold": {
+    "description": "Dalti: alert_threshold"
+  },
+  "personsLeft": "personne(s) devant moi",
+  "@personsLeft": {
+    "description": "Dalti: persons_left"
+  },
+  "smsFallback": "Alerte SMS de secours",
+  "@smsFallback": {
+    "description": "Dalti: sms_fallback"
+  },
+  "smsDesc": "Si votre connexion internet est faible (MVP : simulé).",
+  "@smsDesc": {
+    "description": "Dalti: sms_desc"
+  },
+  "demoMode": "Mode démo : file simulée en direct",
+  "@demoMode": {
+    "description": "Dalti: demo_mode"
+  },
+  "demoDesc": "Les files avancent toutes seules pour la démonstration.",
+  "@demoDesc": {
+    "description": "Dalti: demo_desc"
+  },
+  "switchRole": "Changer de rôle",
+  "@switchRole": {
+    "description": "Dalti: switch_role"
+  },
+  "logout": "Se déconnecter",
+  "@logout": {
+    "description": "Dalti: logout"
+  },
+  "about": "À propos",
+  "@about": {
+    "description": "Dalti: about"
+  },
+  "aboutText": "Dalti v1.0 — MVP (données fictives, sans backend).",
+  "@aboutText": {
+    "description": "Dalti: about_text"
+  },
+  "settings": "Réglages",
+  "@settings": {
+    "description": "Dalti: settings"
+  },
+  "navDashboard": "File",
+  "@navDashboard": {
+    "description": "Dalti: nav_dashboard"
+  },
+  "navScan": "Scanner",
+  "@navScan": {
+    "description": "Dalti: nav_scan"
+  },
+  "navStats": "Stats",
+  "@navStats": {
+    "description": "Dalti: nav_stats"
+  },
+  "managerOf": "Gérant de",
+  "@managerOf": {
+    "description": "Dalti: manager_of"
+  },
+  "counter": "Guichet / service",
+  "@counter": {
+    "description": "Dalti: counter"
+  },
+  "callNext": "Appeler le suivant",
+  "@callNext": {
+    "description": "Dalti: call_next"
+  },
+  "skip": "Sauter",
+  "@skip": {
+    "description": "Dalti: skip"
+  },
+  "pause": "Pause",
+  "@pause": {
+    "description": "Dalti: pause"
+  },
+  "resume": "Reprendre",
+  "@resume": {
+    "description": "Dalti: resume"
+  },
+  "closeQueue": "Fermer",
+  "@closeQueue": {
+    "description": "Dalti: close_queue"
+  },
+  "openQueue": "Ouvrir",
+  "@openQueue": {
+    "description": "Dalti: open_queue"
+  },
+  "addWalkin": "Ajouter un client sur place",
+  "@addWalkin": {
+    "description": "Dalti: add_walkin"
+  },
+  "walkinName": "Nom du client (optionnel)",
+  "@walkinName": {
+    "description": "Dalti: walkin_name"
+  },
+  "walkinAdded": "Ticket sur place émis :",
+  "@walkinAdded": {
+    "description": "Dalti: walkin_added"
+  },
+  "servedToday": "Servis",
+  "@servedToday": {
+    "description": "Dalti: served_today"
+  },
+  "inQueue": "En attente",
+  "@inQueue": {
+    "description": "Dalti: in_queue"
+  },
+  "avgService": "Temps moyen",
+  "@avgService": {
+    "description": "Dalti: avg_service"
+  },
+  "skippedToday": "Sautés",
+  "@skippedToday": {
+    "description": "Dalti: skipped_today"
+  },
+  "upcoming": "Prochains clients",
+  "@upcoming": {
+    "description": "Dalti: upcoming"
+  },
+  "online": "En ligne",
+  "@online": {
+    "description": "Dalti: online"
+  },
+  "walkin": "Sur place",
+  "@walkin": {
+    "description": "Dalti: walkin"
+  },
+  "priorityShort": "Prioritaire",
+  "@priorityShort": {
+    "description": "Dalti: priority_short"
+  },
+  "arrived": "Arrivé",
+  "@arrived": {
+    "description": "Dalti: arrived"
+  },
+  "nobody": "Personne dans la file",
+  "@nobody": {
+    "description": "Dalti: nobody"
+  },
+  "nowCalling": "Appel en cours",
+  "@nowCalling": {
+    "description": "Dalti: now_calling"
+  },
+  "queueEmptyCall": "Aucun client en attente",
+  "@queueEmptyCall": {
+    "description": "Dalti: queue_empty_call"
+  },
+  "scanTitle": "Vérification à l'arrivée",
+  "@scanTitle": {
+    "description": "Dalti: scan_title"
+  },
+  "scanSub": "Scannez le QR du client ou saisissez son code ticket pour éviter les faux tickets.",
+  "@scanSub": {
+    "description": "Dalti: scan_sub"
+  },
+  "cameraNote": "Zone caméra — MVP : scan simulé",
+  "@cameraNote": {
+    "description": "Dalti: camera_note"
+  },
+  "scanHint": "Code ticket (ex : A-042)",
+  "@scanHint": {
+    "description": "Dalti: scan_hint"
+  },
+  "verifyTicket": "Vérifier",
+  "@verifyTicket": {
+    "description": "Dalti: verify_ticket"
+  },
+  "validTicket": "Ticket valide — arrivée enregistrée",
+  "@validTicket": {
+    "description": "Dalti: valid_ticket"
+  },
+  "invalidTicket": "Ticket introuvable dans votre file",
+  "@invalidTicket": {
+    "description": "Dalti: invalid_ticket"
+  },
+  "alreadyChecked": "Déjà enregistré",
+  "@alreadyChecked": {
+    "description": "Dalti: already_checked"
+  },
+  "expectedArrivals": "Clients en ligne attendus",
+  "@expectedArrivals": {
+    "description": "Dalti: expected_arrivals"
+  },
+  "checkIn": "Enregistrer",
+  "@checkIn": {
+    "description": "Dalti: check_in"
+  },
+  "simulateScan": "Simuler le scan",
+  "@simulateScan": {
+    "description": "Dalti: simulate_scan"
+  },
+  "statsTitle": "Statistiques du jour",
+  "@statsTitle": {
+    "description": "Dalti: stats_title"
+  },
+  "perService": "Par service",
+  "@perService": {
+    "description": "Dalti: per_service"
+  },
+  "noShowRate": "Taux d'absence",
+  "@noShowRate": {
+    "description": "Dalti: no_show_rate"
+  },
+  "onlineShare": "Clients via Dalti",
+  "@onlineShare": {
+    "description": "Dalti: online_share"
+  },
+  "welcomeEyebrow": "Votre temps compte",
+  "@welcomeEyebrow": {
+    "description": "Dalti: welcome_eyebrow"
+  },
+  "welcomeTitle": "Moins d'attente. Plus de liberté.",
+  "@welcomeTitle": {
+    "description": "Dalti: welcome_title"
+  },
+  "welcomeBody": "Prenez votre ticket à distance et suivez votre tour en temps réel, où que vous soyez.",
+  "@welcomeBody": {
+    "description": "Dalti: welcome_body"
+  },
+  "createAccount": "Créer un compte",
+  "@createAccount": {
+    "description": "Dalti: create_account"
+  },
+  "signIn": "Se connecter",
+  "@signIn": {
+    "description": "Dalti: sign_in"
+  },
+  "legal": "En continuant, vous acceptez nos Conditions d'utilisation et notre Politique de confidentialité.",
+  "@legal": {
+    "description": "Dalti: legal"
+  },
+  "yourTicket": "Votre ticket",
+  "@yourTicket": {
+    "description": "Dalti: your_ticket"
+  },
+  "twoBeforeYou": "2 personnes avant vous",
+  "@twoBeforeYou": {
+    "description": "Dalti: two_before_you"
+  },
+  "turnApproaching": "Votre tour approche",
+  "@turnApproaching": {
+    "description": "Dalti: turn_approaching"
+  },
+  "registerEyebrow": "Inscription",
+  "@registerEyebrow": {
+    "description": "Dalti: register_eyebrow"
+  },
+  "loginEyebrow": "Bon retour",
+  "@loginEyebrow": {
+    "description": "Dalti: login_eyebrow"
+  },
+  "acceptTerms": "J'accepte les conditions d'utilisation et la politique de confidentialité.",
+  "@acceptTerms": {
+    "description": "Dalti: accept_terms"
+  },
+  "haveAccount": "Déjà un compte ? Se connecter",
+  "@haveAccount": {
+    "description": "Dalti: have_account"
+  },
+  "noAccount": "Pas de compte ? Créer un compte",
+  "@noAccount": {
+    "description": "Dalti: no_account"
+  },
+  "otpEyebrow": "Vérification SMS",
+  "@otpEyebrow": {
+    "description": "Dalti: otp_eyebrow"
+  },
+  "resendCode": "Renvoyer le code",
+  "@resendCode": {
+    "description": "Dalti: resend_code"
+  },
+  "roleNote": "Vous pourrez changer de rôle à tout moment depuis les réglages.",
+  "@roleNote": {
+    "description": "Dalti: role_note"
+  },
+  "navAlerts": "Alertes",
+  "@navAlerts": {
+    "description": "Dalti: nav_alerts"
+  },
+  "scanEntryTitle": "Scanner un QR code",
+  "@scanEntryTitle": {
+    "description": "Dalti: scan_entry_title"
+  },
+  "scanEntrySub": "Accédez directement à une file",
+  "@scanEntrySub": {
+    "description": "Dalti: scan_entry_sub"
+  },
+  "yourActiveTicket": "Votre ticket actif",
+  "@yourActiveTicket": {
+    "description": "Dalti: your_active_ticket"
+  },
+  "soonCalled": "Vous êtes bientôt appelé",
+  "@soonCalled": {
+    "description": "Dalti: soon_called"
+  },
+  "pillWaiting": "En attente",
+  "@pillWaiting": {
+    "description": "Dalti: pill_waiting"
+  },
+  "pillCalled": "Appelé",
+  "@pillCalled": {
+    "description": "Dalti: pill_called"
+  },
+  "position": "Position",
+  "@position": {
+    "description": "Dalti: position"
+  },
+  "ordinalSuffix": "e",
+  "@ordinalSuffix": {
+    "description": "Dalti: ordinal_suffix"
+  },
+  "estTime": "Temps estimé",
+  "@estTime": {
+    "description": "Dalti: est_time"
+  },
+  "follow": "Suivre",
+  "@follow": {
+    "description": "Dalti: follow"
+  },
+  "aroundYou": "Autour de vous",
+  "@aroundYou": {
+    "description": "Dalti: around_you"
+  },
+  "institutions": "Institutions disponibles",
+  "@institutions": {
+    "description": "Dalti: institutions"
+  },
+  "sortedDistance": "Les plus proches d'abord",
+  "@sortedDistance": {
+    "description": "Dalti: sorted_distance"
+  },
+  "persons": "personnes",
+  "@persons": {
+    "description": "Dalti: persons"
+  },
+  "cat1Clinic": "Clinique médicale",
+  "@cat1Clinic": {
+    "description": "Dalti: cat1_clinic"
+  },
+  "cat1Post": "Bureau de poste",
+  "@cat1Post": {
+    "description": "Dalti: cat1_post"
+  },
+  "cat1Barber": "Salon de coiffure",
+  "@cat1Barber": {
+    "description": "Dalti: cat1_barber"
+  },
+  "cat1Restaurant": "Restaurant",
+  "@cat1Restaurant": {
+    "description": "Dalti: cat1_restaurant"
+  },
+  "details": "Détails",
+  "@details": {
+    "description": "Dalti: details"
+  },
+  "openNow": "Ouvert maintenant",
+  "@openNow": {
+    "description": "Dalti: open_now"
+  },
+  "currentLine": "File actuelle",
+  "@currentLine": {
+    "description": "Dalti: current_line"
+  },
+  "minutes": "minutes",
+  "@minutes": {
+    "description": "Dalti: minutes"
+  },
+  "tip": "Conseil",
+  "@tip": {
+    "description": "Dalti: tip"
+  },
+  "lastStep": "Dernière étape",
+  "@lastStep": {
+    "description": "Dalti: last_step"
+  },
+  "takeTicketQ": "Prendre votre ticket ?",
+  "@takeTicketQ": {
+    "description": "Dalti: take_ticket_q"
+  },
+  "bookAppointmentQ": "Réserver un rendez-vous ?",
+  "@bookAppointmentQ": {
+    "description": "Dalti: book_appointment_q"
+  },
+  "joinLineLead": "Vous rejoindrez la file « {service} » à {place}.",
+  "@joinLineLead": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      }
+    },
+    "description": "Dalti: join_line_lead"
+  },
+  "peopleBefore": "Personnes devant vous",
+  "@peopleBefore": {
+    "description": "Dalti: people_before"
+  },
+  "distance": "Distance",
+  "@distance": {
+    "description": "Dalti: distance"
+  },
+  "weWillNotify": "Nous vous préviendrons quand il restera {n} personne(s) devant vous.",
+  "@weWillNotify": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    },
+    "description": "Dalti: we_will_notify"
+  },
+  "appointmentNote": "Présentez-vous 10 min avant votre créneau avec votre QR code.",
+  "@appointmentNote": {
+    "description": "Dalti: appointment_note"
+  },
+  "getTicket": "Obtenir mon ticket",
+  "@getTicket": {
+    "description": "Dalti: get_ticket"
+  },
+  "confirmAppointment": "Confirmer le rendez-vous",
+  "@confirmAppointment": {
+    "description": "Dalti: confirm_appointment"
+  },
+  "liveLine": "File en direct",
+  "@liveLine": {
+    "description": "Dalti: live_line"
+  },
+  "live": "EN DIRECT",
+  "@live": {
+    "description": "Dalti: live"
+  },
+  "youAreNext": "Vous êtes le prochain !",
+  "@youAreNext": {
+    "description": "Dalti: you_are_next"
+  },
+  "nBeforeYou": "Encore {n} personne(s) avant vous",
+  "@nBeforeYou": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    },
+    "description": "Dalti: n_before_you"
+  },
+  "stayClose": "Restez à proximité, nous vous alerterons.",
+  "@stayClose": {
+    "description": "Dalti: stay_close"
+  },
+  "inProgress": "En cours",
+  "@inProgress": {
+    "description": "Dalti: in_progress"
+  },
+  "now": "Maintenant",
+  "@now": {
+    "description": "Dalti: now"
+  },
+  "yourPosition": "Votre position",
+  "@yourPosition": {
+    "description": "Dalti: your_position"
+  },
+  "inLine": "dans la file",
+  "@inLine": {
+    "description": "Dalti: in_line"
+  },
+  "progress": "Progression",
+  "@progress": {
+    "description": "Dalti: progress"
+  },
+  "yourWait": "Votre attente",
+  "@yourWait": {
+    "description": "Dalti: your_wait"
+  },
+  "ticketTaken": "Ticket pris",
+  "@ticketTaken": {
+    "description": "Dalti: ticket_taken"
+  },
+  "expectedTime": "Heure prévue",
+  "@expectedTime": {
+    "description": "Dalti: expected_time"
+  },
+  "checkin": "Contrôle à l'arrivée",
+  "@checkin": {
+    "description": "Dalti: checkin"
+  },
+  "notCheckedIn": "Pas encore arrivé",
+  "@notCheckedIn": {
+    "description": "Dalti: not_checked_in"
+  },
+  "notifEnabled": "Notification activée. Nous vous alerterons à {n} personne(s) avant votre tour.",
+  "@notifEnabled": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    },
+    "description": "Dalti: notif_enabled"
+  },
+  "myTicketsEyebrow": "Vos réservations",
+  "@myTicketsEyebrow": {
+    "description": "Dalti: my_tickets_eyebrow"
+  },
+  "tabActive": "Actifs",
+  "@tabActive": {
+    "description": "Dalti: tab_active"
+  },
+  "activity": "Activité",
+  "@activity": {
+    "description": "Dalti: activity"
+  },
+  "markAllRead": "Tout marquer comme lu",
+  "@markAllRead": {
+    "description": "Dalti: mark_all_read"
+  },
+  "today": "Aujourd'hui",
+  "@today": {
+    "description": "Dalti: today"
+  },
+  "noNotificationsSub": "Vos alertes de file d'attente apparaîtront ici.",
+  "@noNotificationsSub": {
+    "description": "Dalti: no_notifications_sub"
+  },
+  "yourAccount": "Votre compte",
+  "@yourAccount": {
+    "description": "Dalti: your_account"
+  },
+  "preferences": "Préférences",
+  "@preferences": {
+    "description": "Dalti: preferences"
+  },
+  "account": "Compte",
+  "@account": {
+    "description": "Dalti: account"
+  },
+  "switchRoleDesc": "Client ↔ gérant d'établissement",
+  "@switchRoleDesc": {
+    "description": "Dalti: switch_role_desc"
+  },
+  "privacy": "Confidentialité",
+  "@privacy": {
+    "description": "Dalti: privacy"
+  },
+  "privacyDesc": "Seul votre numéro est partagé avec l'établissement.",
+  "@privacyDesc": {
+    "description": "Dalti: privacy_desc"
+  },
+  "quickAccess": "Accès rapide",
+  "@quickAccess": {
+    "description": "Dalti: quick_access"
+  },
+  "scanIntro": "Placez le QR code de l'établissement dans le cadre pour accéder à ses services.",
+  "@scanIntro": {
+    "description": "Dalti: scan_intro"
+  },
+  "flashOn": "Lampe activée",
+  "@flashOn": {
+    "description": "Dalti: flash_on"
+  },
+  "flashOff": "Activer la lampe",
+  "@flashOff": {
+    "description": "Dalti: flash_off"
+  },
+  "whereQr": "Où trouver le QR code ?",
+  "@whereQr": {
+    "description": "Dalti: where_qr"
+  },
+  "whereQrDesc": "Il est affiché à l'accueil ou au guichet de l'établissement.",
+  "@whereQrDesc": {
+    "description": "Dalti: where_qr_desc"
+  },
+  "establishmentCode": "Code de l'établissement",
+  "@establishmentCode": {
+    "description": "Dalti: establishment_code"
+  },
+  "continueLabel": "Continuer",
+  "@continueLabel": {
+    "description": "Dalti: continue"
+  },
+  "enterCodeManually": "Saisir un code manuellement",
+  "@enterCodeManually": {
+    "description": "Dalti: enter_code_manually"
+  },
+  "unknownCode": "Code inconnu",
+  "@unknownCode": {
+    "description": "Dalti: unknown_code"
+  },
+  "tapToSimulate": "MVP : touchez le cadre pour simuler un scan",
+  "@tapToSimulate": {
+    "description": "Dalti: tap_to_simulate"
+  },
+  "addShort": "Client",
+  "@addShort": {
+    "description": "Dalti: add_short"
+  },
+  "avgWait": "Attente moyenne",
+  "@avgWait": {
+    "description": "Dalti: avg_wait"
+  },
+  "pace": "Rythme actuel",
+  "@pace": {
+    "description": "Dalti: pace"
+  },
+  "paceNormal": "Performance normale",
+  "@paceNormal": {
+    "description": "Dalti: pace_normal"
+  },
+  "currentTicket": "Ticket en cours",
+  "@currentTicket": {
+    "description": "Dalti: current_ticket"
+  },
+  "lineActive": "File active",
+  "@lineActive": {
+    "description": "Dalti: line_active"
+  },
+  "nobodyCalled": "Aucun client appelé",
+  "@nobodyCalled": {
+    "description": "Dalti: nobody_called"
+  },
+  "markServed": "Marquer servi",
+  "@markServed": {
+    "description": "Dalti: mark_served"
+  },
+  "nextClient": "Prochain client",
+  "@nextClient": {
+    "description": "Dalti: next_client"
+  },
+  "lineDone": "File terminée",
+  "@lineDone": {
+    "description": "Dalti: line_done"
+  },
+  "everyoneServed": "Tout le monde a été servi",
+  "@everyoneServed": {
+    "description": "Dalti: everyone_served"
+  },
+  "arrival": "Arrivée",
+  "@arrival": {
+    "description": "Dalti: arrival"
+  },
+  "onTheWay": "En route",
+  "@onTheWay": {
+    "description": "Dalti: on_the_way"
+  },
+  "normal": "Normale",
+  "@normal": {
+    "description": "Dalti: normal"
+  },
+  "channel": "Canal",
+  "@channel": {
+    "description": "Dalti: channel"
+  },
+  "call": "Appeler",
+  "@call": {
+    "description": "Dalti: call"
+  },
+  "waitingLine": "File d'attente",
+  "@waitingLine": {
+    "description": "Dalti: waiting_line"
+  },
+  "realtime": "Mise à jour en temps réel",
+  "@realtime": {
+    "description": "Dalti: realtime"
+  },
+  "crowdToday": "Affluence prévue aujourd'hui",
+  "@crowdToday": {
+    "description": "Dalti: crowd_today"
+  },
+  "rushBodyProvider": "Du 18 au 22 du mois et le samedi, prévoyez plus de guichets ouverts.",
+  "@rushBodyProvider": {
+    "description": "Dalti: rush_body_provider"
+  },
+  "entranceQr": "QR code d'entrée",
+  "@entranceQr": {
+    "description": "Dalti: entrance_qr"
+  },
+  "entranceQrDesc": "Affichez-le à l'entrée : les clients le scannent pour rejoindre la file.",
+  "@entranceQrDesc": {
+    "description": "Dalti: entrance_qr_desc"
+  },
+  "demoDescProvider": "Simule l'arrivée de nouveaux clients. Votre file avance seulement quand vous appelez.",
+  "@demoDescProvider": {
+    "description": "Dalti: demo_desc_provider"
+  },
+  "errNetwork": "Connexion au serveur impossible. Vérifiez votre internet.",
+  "@errNetwork": {
+    "description": "Dalti: err_network"
+  },
+  "appearance": "Apparence",
+  "@appearance": {
+    "description": "Dalti: appearance"
+  },
+  "themeSystem": "Automatique (système)",
+  "@themeSystem": {
+    "description": "Dalti: theme_system"
+  },
+  "themeLight": "Mode clair",
+  "@themeLight": {
+    "description": "Dalti: theme_light"
+  },
+  "themeDark": "Mode sombre",
+  "@themeDark": {
+    "description": "Dalti: theme_dark"
+  },
+  "preferencesLocal": "Préférences (enregistrées sur ce téléphone)",
+  "@preferencesLocal": {
+    "description": "Dalti: preferences_local"
+  },
+  "connecting": "Connexion…",
+  "@connecting": {
+    "description": "Dalti: connecting"
+  },
+  "connectingDesc": "Chargement des files depuis Supabase",
+  "@connectingDesc": {
+    "description": "Dalti: connecting_desc"
+  },
+  "onlineDb": "Connecté à la base Dalti",
+  "@onlineDb": {
+    "description": "Dalti: online_db"
+  },
+  "onlineDbDesc": "Supabase · mises à jour en temps réel",
+  "@onlineDbDesc": {
+    "description": "Dalti: online_db_desc"
+  },
+  "offlineMode": "Mode hors ligne",
+  "@offlineMode": {
+    "description": "Dalti: offline_mode"
+  },
+  "offlineModeDesc": "Données de démonstration sur le téléphone",
+  "@offlineModeDesc": {
+    "description": "Dalti: offline_mode_desc"
+  },
+  "retry": "Réessayer",
+  "@retry": {
+    "description": "Dalti: retry"
+  },
+  "offlineCacheDesc": "Dernières données enregistrées sur le téléphone ({date})",
+  "@offlineCacheDesc": {
+    "description": "Dalti: offlineCacheDesc",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "pushOn": "Notifications push activées (FCM)",
+  "@pushOn": {
+    "description": "Dalti: pushOn"
+  },
+  "pushOff": "Notifications push indisponibles",
+  "@pushOff": {
+    "description": "Dalti: pushOff"
+  },
+  "clearHistory": "Effacer",
+  "@clearHistory": {
+    "description": "Dalti: clearHistory"
+  }
+}
